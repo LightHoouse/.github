@@ -5,6 +5,12 @@
 
 ## Learning, one step at a time
 
+Computer labs move quickly. Lighthouse is being built to help students find the next step without waiting for an assistant to reach their desk. Students keep control of their mouse and keyboard.
+
+- **A guide beside your work.** Students join a group and press Alt+L for contextual chat beside their cursor.
+- **Connected support.** Assistants record accessible controls across applications with a compact floating toolbar; the backend keeps recordings scoped to each group.
+- **Grounded suggestions.** The AI service retrieves recorded steps and selects a reference; it does not invent selectors or coordinates.
+
 ### Repositories
 
 | Repository | Purpose |
@@ -13,12 +19,6 @@
 | [LightHosue-Backend](https://github.com/LightHoouse/LightHosue-Backend) | TypeScript API, MongoDB persistence, MQTT gateway, and Coolify deployment |
 | [LightHouse-AI](https://github.com/LightHoouse/LightHouse-AI) | Python retrieval, step selection, guardrails, and evaluation |
 | [Lighthouse-Landing](https://github.com/LightHoouse/Lighthouse-Landing) | React, Tailwind, and Framer Motion landing page, live at [lighthousee.my.id](https://lighthousee.my.id) |
-
-Computer labs move quickly. Lighthouse is being built to help students find the next step without waiting for an assistant to reach their desk. Students keep control of their mouse and keyboard.
-
-- **A guide beside your work.** Students join a group and press Alt+L for contextual chat beside their cursor.
-- **Connected support.** Assistants record accessible controls across applications with a compact floating toolbar; the backend keeps recordings scoped to each group.
-- **Grounded suggestions.** The AI service retrieves recorded steps and selects a reference; it does not invent selectors or coordinates.
 
 ## Product preview
 
