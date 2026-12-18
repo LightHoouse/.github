@@ -1,9 +1,18 @@
 <p align="center"><img src="https://raw.githubusercontent.com/LightHoouse/.github/main/profile/assets/lighthouse.png" alt="Lighthouse" width="600"></p>
 <h1 align="center">Find your next step.</h1>
-<p align="center">A personal lab assistant that helps students learn computer tasks at their own pace. ðŸ”¦</p>
-<p align="center"><a href="https://github.com/LightHoouse/LightHouse-App/releases">Windows downloads</a> Â· <a href="https://github.com/LightHoouse/LightHouse-App">Desktop app</a> Â· <a href="https://github.com/LightHoouse/LightHosue-Backend">Backend</a> Â· <a href="https://github.com/LightHoouse/LightHouse-AI">AI service</a></p>
+<p align="center">A personal lab assistant that helps students learn computer tasks at their own pace. 🔦</p>
+<p align="center"><a href="https://github.com/LightHoouse/LightHouse-App/releases">Windows downloads</a> · <a href="https://github.com/LightHoouse/LightHouse-App">Desktop app</a> · <a href="https://github.com/LightHoouse/LightHosue-Backend">Backend</a> · <a href="https://github.com/LightHoouse/LightHouse-AI">AI service</a> · <a href="https://github.com/LightHoouse/Lighthouse-Landing">Landing page</a> · <a href="https://lighthousee.my.id">Website</a></p>
 
 ## Learning, one step at a time
+
+### Repositories
+
+| Repository | Purpose |
+| --- | --- |
+| [LightHouse-App](https://github.com/LightHoouse/LightHouse-App) | Electron cursor companion, native recorder, and Windows installer |
+| [LightHosue-Backend](https://github.com/LightHoouse/LightHosue-Backend) | TypeScript API, MongoDB persistence, MQTT gateway, and Coolify deployment |
+| [LightHouse-AI](https://github.com/LightHoouse/LightHouse-AI) | Python retrieval, step selection, guardrails, and evaluation |
+| [Lighthouse-Landing](https://github.com/LightHoouse/Lighthouse-Landing) | React, Tailwind, and Framer Motion landing page, live at [lighthousee.my.id](https://lighthousee.my.id) |
 
 Computer labs move quickly. Lighthouse is being built to help students find the next step without waiting for an assistant to reach their desk. Students keep control of their mouse and keyboard.
 
@@ -17,14 +26,6 @@ Computer labs move quickly. Lighthouse is being built to help students find the 
 
 Students join a class with a code, ask questions with **Alt+L**, and receive guidance grounded in the assistant's recorded workflow. Assistants can pause, resume, manage a class, and move recordings between laptops as portable `.lighthouse` files.
 Preview uses fictional demo classroom data. Recording imports are confirmed from a detail screen before being added to a class.
-
-## Repositories
-
-| Repository | Purpose |
-| --- | --- |
-| [LightHouse-App](https://github.com/LightHoouse/LightHouse-App) | Electron cursor companion, native recorder, and Windows installer |
-| [LightHosue-Backend](https://github.com/LightHoouse/LightHosue-Backend) | TypeScript API, MongoDB persistence, MQTT gateway, and Coolify deployment |
-| [LightHouse-AI](https://github.com/LightHoouse/LightHouse-AI) | Python retrieval, step selection, guardrails, and evaluation |
 
 ## Where we are
 
